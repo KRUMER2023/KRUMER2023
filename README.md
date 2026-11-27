@@ -1,9 +1,12 @@
 # Hi 👋, I'm Krunal Parmar
 
+<!-- ![Profile GIF](ProfileGIF.gif) -->
+<img src="https://raw.githubusercontent.com/KRUMER2023/KRUMER2023/main/ProfileGIF.gif" style="width: 100%;">
+
 # 💫 About Me:
 I'm currently a student pursuing the B.Tech in CSE(A.I.) <br>i'm very curious guy how always look for good thing to learn and used them to solve others problem<br><br>Currently Working On Learning New Technologies and How much i know till now , i used it to make small projects with my total efforts and interest.<br>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=KRUMER2023" alt="KRUMER2023" /></a> </p>
+<!-- 
+<p align="left"> <a href="https://github.com/KRUMER2023"><img src="ProfilePhoto.jpg" width="60px" alt="KRUMER2023" /></a> </p> -->
 
 - 🔭 I'm currently working on **An AI/ML Project, that help me better learning and have very amazing features.**
 
