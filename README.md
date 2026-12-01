@@ -1,7 +1,7 @@
 # Hi 👋, I'm Krunal Parmar
 
 <!-- ![Profile GIF](ProfileGIF.gif) -->
-<img src="https://raw.githubusercontent.com/KRUMER2023/KRUMER2023/main/ProfileGIF.gif" style="width: 100%;">
+<!-- <img src="https://raw.githubusercontent.com/KRUMER2023/KRUMER2023/main/ProfileGIF.gif" style="width: 100%;"> -->
 
 # 💫 About Me:
 I'm currently a student pursuing the B.Tech in CSE(A.I.) <br>i'm very curious guy how always look for good thing to learn and used them to solve others problem<br><br>Currently Working On Learning New Technologies and How much i know till now , i used it to make small projects with my total efforts and interest.<br>
