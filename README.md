@@ -1,64 +1,32 @@
-<img align="right" width="400" src="ui/profile.svg" alt="Krunal Parmar, B.Tech CSE (AI), CGPA 8.56, LeetCode Knight 1879">
+# Hi 👋, I'm Krunal Parmar
 
-### Hi, I'm Krunal 👋
+<!-- ![Profile GIF](ProfileGIF.gif) -->
+<img src="https://raw.githubusercontent.com/KRUMER2023/KRUMER2023/main/ProfileGIF.gif" style="width: 100%;">
 
-I build AI-powered, full-stack things: retrieval systems, try-on apps and desktop tools.
+# 💫 About Me:
+I'm currently a student pursuing the B.Tech in CSE(A.I.) <br>i'm very curious guy how always look for good thing to learn and used them to solve others problem<br><br>Currently Working On Learning New Technologies and How much i know till now , i used it to make small projects with my total efforts and interest.<br>
+<!-- 
+<p align="left"> <a href="https://github.com/KRUMER2023"><img src="ProfilePhoto.jpg" width="60px" alt="KRUMER2023" /></a> </p> -->
 
-Currently open to software engineering internships.
+- 🔭 I'm currently working on **An AI/ML Project, that help me better learning and have very amazing features.**
 
-<a href="mailto:parmarkrunal1805@gmail.com"><img height="34" src="ui/email.svg" alt="Email"></a>
-<a href="https://linkedin.com/in/krunal-point"><img height="34" src="ui/linkedin.svg" alt="LinkedIn"></a>
+- 🌱 I'm currently learning **LangGraph and LangChain**
 
-<br clear="all">
+- 👯 I'm looking to collaborate on **Any Open Source Project and love to help and contribute on some personal projects.**
 
-### Selected work
+- 📫 How to reach me **krunalparmarofficial1805@gmail.com**
 
-<img align="left" width="380" src="ui/rag.svg" alt="Rag_Apex">
-
-**Retrieval that recovers on its own.**<br>
-Scraper fallbacks stop after 3 tries, so API bills can't loop.
-
-<a href="https://github.com/KRUMER2023/Rag_Apex"><img height="34" src="ui/visit.svg" alt="Visit Rag_Apex"></a>
-
-<br clear="all">
-
-<img align="right" width="380" src="ui/instatry.svg" alt="InstaTry">
-
-**A fitting room in your pocket.**<br>
-Gemini 2.5 image generation with secure sign-in.
-
-<a href="https://github.com/KRUMER2023/Insta-Try-The-Fitting-Room-in-Your-Pocket"><img height="34" src="ui/visit.svg" alt="Visit InstaTry"></a>
-<a href="https://instatry-app.web.app/"><img height="34" src="ui/demo.svg" alt="View InstaTry demo"></a>
-
-<br clear="all">
-
-<img align="left" width="380" src="ui/spectra.svg" alt="SpectraNote">
-
-**Research without switching windows.**<br>
-Capture what you see straight into your document.
-
-<a href="https://github.com/KRUMER2023/SpectraNote"><img height="34" src="ui/visit.svg" alt="Visit SpectraNote"></a>
-<a href="https://drive.google.com/file/d/1iwM51qbnESZ4b4w_bwFqe6I78PkHqfsY/view?usp=drive_link"><img height="34" src="ui/demo.svg" alt="View SpectraNote demo"></a>
-
-<br clear="all">
-
-### Toolkit
-
-<img width="100%" src="ui/skills.svg" alt="Python, Java, C, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind, RAG, Gemini, PostgreSQL, MongoDB, MySQL, Redis, Qdrant, Docker, n8n">
-
-### Activity
-
-<p align="center">
-<img width="49%" src="https://streak-stats.demolab.com?user=KRUMER2023&background=12141D&ring=8B9CFF&fire=7FE7DC&currStreakLabel=7FE7DC&sideNums=F2F4FA&currStreakNum=F2F4FA&sideLabels=9AA3B8&dates=9AA3B8&hide_border=true&border_radius=22" alt="GitHub streak">
-<a href="https://leetcode.com/Krunal_1805"><img width="49%" src="https://leetcard.jacoblin.cool/Krunal_1805?theme=dark&radius=22&border=0&font=Inter" alt="LeetCode stats"></a>
-<br>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KRUMER2023&theme=github_dark" alt="GitHub stats">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KRUMER2023&theme=github_dark" alt="Top languages">
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/KRUMER2023" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="KRUMER2023" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/krunal-point" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="krunal-point" height="30" width="40" /></a>
+<a href="https://leetcode.com/Krunal_1805" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="Krunal_1805" height="30" width="40" /></a>
 </p>
 
-<p align="center">
-Let's build something.<br><br>
-<a href="mailto:parmarkrunal1805@gmail.com"><img height="34" src="ui/email.svg" alt="Email"></a>
-<a href="https://linkedin.com/in/krunal-point"><img height="34" src="ui/linkedin.svg" alt="LinkedIn"></a>
-<a href="https://github.com/KRUMER2023"><img height="34" src="ui/github.svg" alt="GitHub"></a>
-</p>
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/blender" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=blender" alt="blender" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/firebase" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/illustrator" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=illustrator" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/reactnative" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="reactnative" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/redis" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=redis" alt="redis" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/spring" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=spring" alt="spring" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a></p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=KRUMER2023&show_icons=true&locale=en&layout=compact" alt="KRUMER2023" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=KRUMER2023&show_icons=true&locale=en" alt="KRUMER2023" /></p>
+
