@@ -42,6 +42,9 @@ Capture what you see straight into your document.
 
 <br clear="all">
 
+
+<!-- ------------------------------- Add projects above -------------------------------------- -->
+
 ### Toolkit
 
 <img width="100%" src="ui/skills.svg" alt="Python, Java, C, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind, RAG, Gemini, PostgreSQL, MongoDB, MySQL, Redis, Qdrant, Docker, n8n">
