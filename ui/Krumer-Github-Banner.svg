@@ -58,10 +58,10 @@
     <text x="94" y="38" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#601C01">PARMAR</text>
   </g>
   <g transform="translate(1190 55)" font-family="Arial, Helvetica, sans-serif" fill="#601C01">
-    <text x="0" y="13" font-size="13" font-weight="700" letter-spacing="3">PORTFOLIO / 2026</text>
-    <path d="M0 28H345" stroke="#601C01" stroke-opacity=".28"/>
-    <text x="0" y="52" font-size="14" font-weight="600" letter-spacing="1.2">BUILDING AT THE INTERSECTION OF</text>
-    <text x="0" y="75" font-size="17" font-weight="800">SOFTWARE  ×  INTELLIGENCE</text>
+    <!-- <text x="0" y="13" font-size="13" font-weight="700" letter-spacing="3">PORTFOLIO / 2026</text> -->
+    <path d="M0 28H345" stroke="#601C01" stroke-opacity=""/>
+    <text x="0" y="16" font-size="14" font-weight="600" letter-spacing="1.2">BUILDING AT THE INTERSECTION OF</text>
+    <text x="0" y="50" font-size="17" font-weight="800">SOFTWARE  ×  INTELLIGENCE</text>
   </g>
 
   <!-- Main headline -->
