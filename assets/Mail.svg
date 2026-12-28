@@ -1,0 +1,71 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="220" height="64" viewBox="0 0 220 64">
+
+  <defs>
+    <linearGradient id="emailBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#341806"/>
+      <stop offset="100%" stop-color="#ee5011"/>
+    </linearGradient>
+
+    <linearGradient id="emailLine">
+      <stop offset="0%" stop-color="#E46B25"/>
+      <stop offset="50%" stop-color="#F2DFC3"/>
+      <stop offset="100%" stop-color="#E46B25"/>
+    </linearGradient>
+
+    <linearGradient id="emailSweep">
+      <stop offset="0%" stop-color="#E46B25" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F2DFC3" stop-opacity=".30"/>
+      <stop offset="100%" stop-color="#E46B25" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="emailClip">
+      <rect x="2" y="2" width="216" height="60" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="216" height="60" rx="16"
+        fill="url(#emailBg)"/>
+
+  <!-- Animated border pulse -->
+  <rect x="2" y="2" width="216" height="60" rx="16"
+        fill="none" stroke="#E46B25" stroke-width="1.5"
+        opacity=".8">
+    <animate attributeName="stroke-opacity"
+             values=".35;1;.35" dur="2.8s"
+             repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Smooth shine sweep -->
+  <g clip-path="url(#emailClip)">
+    <rect x="-65" y="2" width="65" height="60"
+          fill="url(#emailSweep)"
+          transform="skewX(-22)">
+      <animate attributeName="x"
+               values="-65;285"
+               dur="3s"
+               repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="110" y="42" text-anchor="middle"
+        font-family="Inter, Segoe UI, sans-serif"
+        font-size="30" font-weight="700"
+        letter-spacing="1.2" fill="#F2DFC3">
+    Email
+  </text>
+
+  <!-- Original underline animation: unchanged -->
+  <!-- <path d="M82 49 Q110 55 138 49"
+        fill="none" stroke="#E46B25"
+        stroke-width="2" stroke-linecap="round"
+        pathLength="100" stroke-dasharray="100"
+        stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset"
+             values="100;0;0;100"
+             keyTimes="0;.4;.8;1"
+             dur="3s" repeatCount="indefinite"/>
+  </path> -->
+
+</svg>

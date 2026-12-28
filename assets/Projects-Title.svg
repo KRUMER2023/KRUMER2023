@@ -1,0 +1,102 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="150"
+     viewBox="0 0 900 150">
+
+  <defs>
+    <linearGradient id="orangeGlow">
+      <stop offset="0%" stop-color="#E46B25"/>
+      <stop offset="50%" stop-color="#F2DFC3"/>
+      <stop offset="100%" stop-color="#E46B25"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-50%" y="-50%"
+            width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Small editorial label -->
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="5" y="25"
+          font-size="15"
+          font-weight="700"
+          letter-spacing="3"
+          fill="#E46B25">
+      THE CREATIVE CORNER
+    </text>
+
+    <path d="M5 36 H250"
+          stroke="#E46B25"
+          stroke-width="3"
+          opacity=".45"/>
+  </g>
+
+  <!-- Main heading -->
+  <g font-family="Inter, Segoe UI, sans-serif"
+     font-weight="800"
+     font-size="48"
+     letter-spacing="-1.8">
+
+    <text x="5" y="94" fill="#a75525">
+      Take a look to
+    </text>
+
+    <text x="330" y="94" fill="#E46B25">
+      My Projects
+    </text>
+
+    <text x="610" y="94" fill="#E46B25">:</text>
+  </g>
+
+  <!-- Animated underline glow -->
+  <path d="M330 108 Q510 125 690 107"
+        fill="none"
+        stroke="#E46B25"
+        stroke-width="5"
+        stroke-linecap="round"
+        opacity=".22"
+        filter="url(#softGlow)"/>
+
+  <!-- Underline draws in, then gently pulses -->
+  <path d="M330 108 Q510 125 690 107"
+        fill="none"
+        stroke="url(#orangeGlow)"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="100"
+        stroke-dasharray="100"
+        stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset"
+             values="100;0;0"
+             keyTimes="0;0.55;1"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </path>
+
+  <!-- Sparkle -->
+  <g transform="translate(735 49)">
+    <path d="M0 -12 L3 -3 L12 0 L3 3 L0 12
+             L-3 3 L-12 0 L-3 -3 Z"
+          fill="#E46B25">
+      <animateTransform attributeName="transform"
+                        type="rotate"
+                        from="0" to="90"
+                        dur="2s"
+                        repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+               values=".4;1;.4"
+               dur="2s"
+               repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Small floating accent -->
+  <circle cx="770" cy="105" r="5" fill="#E46B25">
+    <animate attributeName="cy"
+             values="105;98;105"
+             dur="2.5s"
+             repeatCount="indefinite"/>
+  </circle>
+
+</svg>
