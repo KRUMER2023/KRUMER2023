@@ -16,8 +16,10 @@ Turing my ideas into working systems.
 
 <br clear="all"> -->
 
-### Take a look to My Projects : 
+---
 
+### Take a look to My Projects : 
+<!-- 
 <img align="left" width="380" src="ui/spectra.svg" alt="SpectraNote">
 
 **Research without switching windows.**<br>
@@ -48,7 +50,16 @@ Scraper fallbacks stop after 3 tries, so API bills can't loop.
 
 <a href="https://github.com/KRUMER2023/Rag_Apex"><img height="34" src="ui/visit.svg" alt="Visit Rag_Apex"></a>
 
-<br clear="all">
+<br clear="all"> -->
+
+<p align="center">
+  <a href="YOUR_PROJECT_URL">
+    <img src="./assets/project_cards/spectranote.svg" width="49%" />
+  </a>
+  <a href="YOUR_SECOND_PROJECT_URL">
+    <img src="./assets/project_cards/instatry.svg" width="49%" />
+  </a>
+</p>
 
 <!-- ------------------------------- Add projects above -------------------------------------- -->
 
