@@ -60,15 +60,15 @@
   <g transform="translate(1190 55)" font-family="Arial, Helvetica, sans-serif" fill="#601C01">
     <!-- <text x="0" y="13" font-size="13" font-weight="700" letter-spacing="3">PORTFOLIO / 2026</text> -->
     <path d="M0 28H345" stroke="#601C01" stroke-opacity=""/>
-    <text x="0" y="16" font-size="14" font-weight="600" letter-spacing="1.2">BUILDING AT THE INTERSECTION OF</text>
-    <text x="0" y="50" font-size="17" font-weight="800">SOFTWARE  ×  INTELLIGENCE</text>
+    <text x="0" y="16" font-size="15" font-weight="600" letter-spacing="1.2">BUILDING AT THE INTERSECTION OF</text>
+    <text x="0" y="50" font-size="18" font-weight="800">SOFTWARE  ×  INTELLIGENCE</text>
   </g>
 
   <!-- Main headline -->
   <g transform="translate(66 156)">
-    <text x="0" y="-25" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800"
+    <text x="0" y="-25" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800"
           letter-spacing="2.5" fill="#E46B25">SOFTWARE × AI ENGINEER</text>
-    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800"
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800"
           letter-spacing="2.5" fill="#E46B25">FULL-STACK BUILDER</text>
     <text x="0" y="42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600"
           letter-spacing=".8" fill="#601C01">I TURN COMPLEX IDEAS INTO</text>
@@ -79,7 +79,7 @@
     <path d="M2 230 C120 214 240 246 386 218" fill="none" stroke="url(#orange)"
           stroke-width="10" stroke-linecap="round"/>
     <!-- <path d="M375 218l25 -12 -8 25" fill="none" stroke="#E46B25" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/> -->
-    <text x="2" y="277" font-family="Arial, Helvetica, sans-serif" font-size="17"
+    <text x="2" y="277" font-family="Arial, Helvetica, sans-serif" font-size="20"
           font-weight="600" letter-spacing=".3" fill="#601C01">From a line of code to an intelligent product.</text>
   </g>
 
@@ -143,6 +143,6 @@
     <text x="0" y="8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
           font-size="24" font-weight="900" fill="#3C1700">KP</text>
   </g>
-  <text x="66" y="465" font-family="Arial, Helvetica, sans-serif" font-size="11"
+  <text x="66" y="465" font-family="Arial, Helvetica, sans-serif" font-size="15"
         font-weight="700" letter-spacing="2.2" fill="#601C01" opacity=".72">CURIOUS BY NATURE  ·  BUILDER BY CHOICE</text>
 </svg>
