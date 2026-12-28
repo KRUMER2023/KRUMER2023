@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ui/Krumer-Github-Banner.svg" width="100%" />
+  <img src="./assets/ui/Krumer-Github-Banner.svg" width="100%" />
 </p>
 <!-- 
 <img align="right" width="400" src="ui/profile.svg" alt="Krunal Parmar, B.Tech CSE (AI), CGPA 8.56, LeetCode Knight 1879"> -->
