@@ -1,36 +1,22 @@
-<img align="right" width="400" src="ui/profile.svg" alt="Krunal Parmar, B.Tech CSE (AI), CGPA 8.56, LeetCode Knight 1879">
+<p align="center">
+  <img src="ui/Krumer-Github-Banner.svg" width="100%" />
+</p>
+<!-- 
+<img align="right" width="400" src="ui/profile.svg" alt="Krunal Parmar, B.Tech CSE (AI), CGPA 8.56, LeetCode Knight 1879"> -->
 
-### Hi, I'm Krunal 👋
 
-I build AI-powered, full-stack things: retrieval systems, try-on apps and desktop tools.
+<!-- ### Hi, I'm Krunal 👋
 
-Currently open to software engineering internships.
+I'm an Software x AI Engineer And also a Full-Stack Engineer
+
+Turing my ideas into working systems.
 
 <a href="mailto:parmarkrunal1805@gmail.com"><img height="34" src="ui/email.svg" alt="Email"></a>
 <a href="https://linkedin.com/in/krunal-point"><img height="34" src="ui/linkedin.svg" alt="LinkedIn"></a>
 
-<br clear="all">
+<br clear="all"> -->
 
-### Selected work
-
-<img align="left" width="380" src="ui/rag.svg" alt="Rag_Apex">
-
-**Retrieval that recovers on its own.**<br>
-Scraper fallbacks stop after 3 tries, so API bills can't loop.
-
-<a href="https://github.com/KRUMER2023/Rag_Apex"><img height="34" src="ui/visit.svg" alt="Visit Rag_Apex"></a>
-
-<br clear="all">
-
-<img align="right" width="380" src="ui/instatry.svg" alt="InstaTry">
-
-**A fitting room in your pocket.**<br>
-Gemini 2.5 image generation with secure sign-in.
-
-<a href="https://github.com/KRUMER2023/Insta-Try-The-Fitting-Room-in-Your-Pocket"><img height="34" src="ui/visit.svg" alt="Visit InstaTry"></a>
-<a href="https://instatry-app.web.app/"><img height="34" src="ui/demo.svg" alt="View InstaTry demo"></a>
-
-<br clear="all">
+### Take a look to My Projects : 
 
 <img align="left" width="380" src="ui/spectra.svg" alt="SpectraNote">
 
@@ -42,6 +28,27 @@ Capture what you see straight into your document.
 
 <br clear="all">
 
+
+
+<img align="right" width="380" src="ui/instatry.svg" alt="InstaTry">
+
+**A fitting room in your pocket.**<br>
+Gemini 2.5 image generation with secure sign-in.
+
+<a href="https://github.com/KRUMER2023/Insta-Try-The-Fitting-Room-in-Your-Pocket"><img height="34" src="ui/visit.svg" alt="Visit InstaTry"></a>
+<a href="https://instatry-app.web.app/"><img height="34" src="ui/demo.svg" alt="View InstaTry demo"></a>
+
+<br clear="all">
+
+
+<img align="left" width="380" src="ui/rag.svg" alt="Rag_Apex">
+
+**Retrieval that recovers on its own.**<br>
+Scraper fallbacks stop after 3 tries, so API bills can't loop.
+
+<a href="https://github.com/KRUMER2023/Rag_Apex"><img height="34" src="ui/visit.svg" alt="Visit Rag_Apex"></a>
+
+<br clear="all">
 
 <!-- ------------------------------- Add projects above -------------------------------------- -->
 
