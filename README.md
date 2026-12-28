@@ -19,19 +19,19 @@ Turing my ideas into working systems.
 ---
 
 ### Take a look to My Projects : 
-<!-- 
-<img align="left" width="380" src="ui/spectra.svg" alt="SpectraNote">
+
+<!-- <img align="left" width="380" src="./assets/ui/spectra.svg" alt="SpectraNote">
 
 **Research without switching windows.**<br>
 Capture what you see straight into your document.
 
-<a href="https://github.com/KRUMER2023/SpectraNote"><img height="34" src="ui/visit.svg" alt="Visit SpectraNote"></a>
-<a href="https://drive.google.com/file/d/1iwM51qbnESZ4b4w_bwFqe6I78PkHqfsY/view?usp=drive_link"><img height="34" src="ui/demo.svg" alt="View SpectraNote demo"></a>
+<a href="https://github.com/KRUMER2023/SpectraNote"><img height="34" src="./assets/ui/visit.svg" alt="Visit SpectraNote"></a>
+<a href="https://drive.google.com/file/d/1iwM51qbnESZ4b4w_bwFqe6I78PkHqfsY/view?usp=drive_link"><img height="34" src="./assets/ui/demo.svg" alt="View SpectraNote demo"></a>
 
-<br clear="all">
+<br clear="all"> -->
 
 
-
+<!-- 
 <img align="right" width="380" src="ui/instatry.svg" alt="InstaTry">
 
 **A fitting room in your pocket.**<br>
@@ -57,7 +57,7 @@ Scraper fallbacks stop after 3 tries, so API bills can't loop.
     <img src="./assets/project_cards/spectranote.svg" width="49%" />
   </a>
   <a href="YOUR_SECOND_PROJECT_URL">
-    <img src="./assets/project_cards/instatry.svg" width="49%" />
+    <img src="./assets/project_cards/spectranote.svg" width="49%" />
   </a>
 </p>
 
@@ -65,7 +65,7 @@ Scraper fallbacks stop after 3 tries, so API bills can't loop.
 
 ### Toolkit
 
-<img width="100%" src="ui/skills.svg" alt="Python, Java, C, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind, RAG, Gemini, PostgreSQL, MongoDB, MySQL, Redis, Qdrant, Docker, n8n">
+<img width="100%" src="./assets/ui/skills.svg" alt="Python, Java, C, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind, RAG, Gemini, PostgreSQL, MongoDB, MySQL, Redis, Qdrant, Docker, n8n">
 
 ### Activity
 
@@ -79,7 +79,7 @@ Scraper fallbacks stop after 3 tries, so API bills can't loop.
 
 <p align="center">
 Let's build something.<br><br>
-<a href="mailto:parmarkrunal1805@gmail.com"><img height="34" src="ui/email.svg" alt="Email"></a>
-<a href="https://linkedin.com/in/krunal-point"><img height="34" src="ui/linkedin.svg" alt="LinkedIn"></a>
-<a href="https://github.com/KRUMER2023"><img height="34" src="ui/github.svg" alt="GitHub"></a>
+<a href="mailto:parmarkrunal1805@gmail.com"><img height="34" src="./assets/ui/email.svg" alt="Email"></a>
+<a href="https://linkedin.com/in/krunal-point"><img height="34" src="./assets/ui/linkedin.svg" alt="LinkedIn"></a>
+<a href="https://github.com/KRUMER2023"><img height="34" src="./assets/ui/github.svg" alt="GitHub"></a>
 </p>
