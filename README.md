@@ -59,15 +59,18 @@ CGPA 8.56 || LeetCode Knight 1879
 
 ---
 
-<picture>
-<source media="(prefers-color-scheme: dark)">
+
+<p align="center">
+<picture >
+<source media="(prefers-color-scheme: dark)" >
   <img src="./assets/Skill-Arsenal-Title.svg" width="100%" alt="My Skill Arsenal :" />
 </picture>
 
 <div align="center">
 <img  width="49%" src="./assets/Languages-Card-Showcase.svg" alt="Languages Known: Python, Java, C, JavaScript, TypeScript">
-<img  width="49%" src="./assets/Languages-Card-Showcase.svg" alt="Languages Known: Python, Java, C, JavaScript, TypeScript">
+<img  width="49%" src="./assets/Frontend-Card-Showcase.svg" alt="Languages Known: Python, Java, C, JavaScript, TypeScript">
 </div>
+</p>
 
 ---
 
