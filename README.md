@@ -85,6 +85,10 @@ CGPA 8.56 || LeetCode Knight 1879
 <img  width="100%" src="./assets/ai-ml-technologies-card.svg" alt="AI/ML Technologies: LLM's, Chatbots, Rag-Systems, Vector Storage, Embeddings, Prompting, Gen-AI, Agent Development, Multi-Agent System, AI Automation, AI Integration, Pydantic AI, AI Automation, Lang-chain, Pandas, NumPy, Scikit Learn">
 </picture>
 
+<picture>
+<img  width="100%" src="./assets/tools-card-showcase.svg" alt="Mostly Used Tools: Git, Github, Docker, Postman, n8n, Clerk, Ollama, Figma, Obsidian, Gemini-Notebook, Firebase, Hugging-Face">
+</picture>
+</picture>
 
 </p>
 
