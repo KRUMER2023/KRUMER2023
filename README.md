@@ -67,9 +67,14 @@ CGPA 8.56 || LeetCode Knight 1879
 </picture>
 
 <div align="center">
+<picture>
 <img  width="49%" src="./assets/Languages-Card-Showcase.svg" alt="Languages Known: Python, Java, C, JavaScript, TypeScript">
-<img  width="49%" src="./assets/Frontend-Card-Showcase.svg" alt="Languages Known: Python, Java, C, JavaScript, TypeScript">
+</picture>
+<picture>
+<img  width="49%" src="./assets/Frontend-Card-Showcase.svg" alt="Frontend technologies Known: Python-Tkinter, React.js, Next.js, Tailwind CSS, HTML, CSS">
+</picture>
 </div>
+
 </p>
 
 ---
