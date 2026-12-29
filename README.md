@@ -23,10 +23,11 @@ CGPA 8.56 || LeetCode Knight 1879
 </p>
 
 ---
-
+<picture>
 <div align="left">
   <img src="./assets/Projects-Title.svg" width="100%" alt="Take a look to My Projects :" />
 </div>
+</picture>
 
 <br clear="all">
 
@@ -61,8 +62,7 @@ CGPA 8.56 || LeetCode Knight 1879
 
 
 <p align="center">
-<picture >
-<source media="(prefers-color-scheme: dark)" >
+<picture>
   <img src="./assets/Skill-Arsenal-Title.svg" width="100%" alt="My Skill Arsenal :" />
 </picture>
 
