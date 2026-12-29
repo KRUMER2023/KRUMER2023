@@ -1,8 +1,10 @@
 <p align="center">
+<picture>
   <img 
     src="./assets/Krumer-Github-Banner.svg" width="100%" 
     alt="Krunal Parmar, a Software x Ai Engineer. And a Full-Stack builder. i turn the complex ideas into Working Systems. Curious by nature, builder by choice."
   />
+</picture>
 </p>
 
 <p align="center" >
