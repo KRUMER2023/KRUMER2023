@@ -164,12 +164,12 @@
     <rect x="98" y="173" width="75" height="27"
           rx="7" fill="#D9B98F"/>
     <text x="135.5" y="191" text-anchor="middle"
-          fill="#601C01">Tkinter</text>
+          fill="#601C01">python-docx</text>
 
     <rect x="181" y="173" width="82" height="27"
           rx="7" fill="#D9B98F"/>
     <text x="222" y="191" text-anchor="middle"
-          fill="#601C01">Electron</text>
+          fill="#601C01">Tkinter</text>
 
     <rect x="271" y="173" width="62" height="27"
           rx="7" fill="#D9B98F"/>

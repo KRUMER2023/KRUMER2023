@@ -59,9 +59,13 @@ CGPA 8.56 || LeetCode Knight 1879
 
 ---
 
-### Toolkit
+<div align="left">
+  <img src="./assets/Skill-Arsenal-Title.svg" width="100%" alt="My Skill Arsenal :" />
+</div>
 
-<img width="100%" src="./assets/ui/skills.svg" alt="Python, Java, C, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind, RAG, Gemini, PostgreSQL, MongoDB, MySQL, Redis, Qdrant, Docker, n8n">
+<div align="center">
+<img  width="80%" src="./assets/Languages-Card-Showcase.svg" alt="Languages Known: Python, Java, C, JavaScript, TypeScript">
+</div>
 
 ---
 
@@ -77,9 +81,15 @@ CGPA 8.56 || LeetCode Knight 1879
 
 ---
 
+<p align="center" style="font-size: 20px; font-weight: 800">
+Let's build something....
+</p>
+
 <p align="center">
-Let's build something.<br><br>
-<a href="mailto:parmarkrunal1805@gmail.com"><img height="34" src="./assets/ui/email.svg" alt="Email"></a>
-<a href="https://linkedin.com/in/krunal-point"><img height="34" src="./assets/ui/linkedin.svg" alt="LinkedIn"></a>
-<a href="https://github.com/KRUMER2023"><img height="34" src="./assets/ui/github.svg" alt="GitHub"></a>
+  <a href="mailto:parmarkrunal1805@gmail.com" >
+    <img src="./assets/Mail.svg" width="20%" alt="Email : parmarkrunal1805@gmail.com"/>
+  </a>
+  <a href="https://www.linkedin.com/in/krunal-point/" >
+    <img src="./assets/Linkedin.svg" width="20%" alt="LinkedIn : https://www.linkedin.com/in/krunal-point/"/>
+  </a>
 </p>

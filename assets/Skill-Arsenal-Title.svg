@@ -1,0 +1,196 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="150"
+     viewBox="0 0 900 150">
+
+  <defs>
+    <linearGradient id="arsenalGradient">
+      <stop offset="0%" stop-color="#E46B25"/>
+      <stop offset="50%" stop-color="#F2DFC3"/>
+      <stop offset="100%" stop-color="#E46B25"/>
+    </linearGradient>
+
+    <radialGradient id="arsenalGlow">
+      <stop offset="0%" stop-color="#E46B25" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#E46B25" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="arsenalBlur" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Section label -->
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="5" y="25"
+          font-size="20"
+          font-weight="700"
+          letter-spacing="3"
+          fill="#E46B25">
+      BUILT WITH CURIOSITY
+    </text>
+
+    <path d="M5 39 H165"
+          stroke="#E46B25"
+          stroke-width="1"
+          opacity=".45"/>
+
+    <text x="175" y="45"
+          font-size="15"
+          letter-spacing="2"
+          fill="#a75525"
+    >
+      /  MY TOOLKIT
+    </text>
+  </g>
+
+  <!-- Main heading -->
+  <g font-family="Inter, Segoe UI, sans-serif"
+     font-weight="800"
+     font-size="51"
+     letter-spacing="-2">
+
+    <text x="5" y="96" fill="#a75525">
+      My Skill
+    </text>
+
+    <text x="210" y="96" fill="#E46B25">
+      Arsenal
+    </text>
+  </g>
+
+  <!-- Arsenal underline glow -->
+  <path d="M210 111 Q400 126 510 109"
+        fill="none"
+        stroke="#E46B25"
+        stroke-width="6"
+        stroke-linecap="round"
+        opacity=".22"
+        filter="url(#arsenalBlur)"/>
+
+  <!-- Animated underline -->
+  <path d="M210 111 Q400 126 510 109"
+        fill="none"
+        stroke="url(#arsenalGradient)"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="100"
+        stroke-dasharray="100"
+        stroke-dashoffset="100">
+
+    <animate attributeName="stroke-dashoffset"
+             values="100;0;0"
+             keyTimes="0;.55;1"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </path>
+
+  <!-- Decorative orbital system -->
+  <g transform="translate(550 76)">
+
+    <!-- Soft ambient glow -->
+    <circle r="48" fill="url(#arsenalGlow)"
+            opacity=".45"/>
+
+    <!-- Orbital rings -->
+    <ellipse rx="43" ry="17"
+             fill="none"
+             stroke="#601C01"
+             stroke-width="1"
+             opacity=".35"
+             transform="rotate(-35)"/>
+
+    <ellipse rx="43" ry="17"
+             fill="none"
+             stroke="#E46B25"
+             stroke-width="1.2"
+             stroke-dasharray="4 5"
+             opacity=".75"
+             transform="rotate(55)"/>
+
+    <!-- Rotating orbital element -->
+    <g>
+      <animateTransform attributeName="transform"
+                        type="rotate"
+                        from="0" to="360"
+                        dur="12s"
+                        repeatCount="indefinite"/>
+
+      <circle cx="43" cy="0" r="4"
+              fill="#E46B25"/>
+
+      <circle cx="43" cy="0" r="8"
+              fill="#E46B25"
+              opacity=".2"/>
+    </g>
+
+    <!-- Center core -->
+    <circle r="12" fill="#c94612"/>
+
+    <circle r="7" fill="#d47742">
+      <animate attributeName="r"
+               values="6;8;6"
+               dur="2s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="17"
+            fill="none"
+            stroke="#E46B25"
+            stroke-width="1"
+            opacity=".35">
+      <animate attributeName="r"
+               values="14;21;14"
+               dur="2s"
+               repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+               values=".5;0;.5"
+               dur="2s"
+               repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Technical decorative connection -->
+  <path d="M630 76 H835 V105 H855"
+        fill="none"
+        stroke="#E46B25"
+        stroke-width="2"
+        stroke-dasharray="3 4"
+        opacity=".55"/>
+
+  <circle cx="855" cy="105" r="5"
+          fill="#E46B25">
+    <animate attributeName="r"
+             values="2;4;2"
+             dur="1.8s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Small technical coordinates -->
+  <g font-family="Inter, Segoe UI, sans-serif"
+     font-size="15"
+     letter-spacing="1.5"
+     fill="#a75525"
+     >
+
+    <text x="835" y="47">SK / 01</text>
+    <text x="835" y="60">ACTIVE</text>
+  </g>
+
+  <!-- Small floating sparks -->
+  <circle cx="650" cy="48" r="2.5" fill="#E46B25">
+    <animate attributeName="opacity"
+             values=".2;1;.2"
+             dur="2s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="675" cy="120" r="2" fill="#601C01">
+    <animate attributeName="cy"
+             values="120;113;120"
+             dur="2.5s"
+             repeatCount="indefinite"/>
+  </circle>
+
+</svg>
