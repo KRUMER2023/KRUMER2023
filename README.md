@@ -77,6 +77,11 @@ CGPA 8.56 || LeetCode Knight 1879
 </picture>
 </div>
 
+<picture>
+<img  width="100%" src="./assets/backend-database-card-showcase.svg" alt="Backend and Databases Known: Fastapi, Node.js, Express.js, MongoDB, MySQL, SQLite, PostreSQL, Convex, Supabase, Firebase, Qdrant, Redis, ChromaDB">
+</picture>
+
+
 </p>
 
 ---

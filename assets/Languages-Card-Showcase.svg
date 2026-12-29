@@ -78,7 +78,7 @@
   </path>
 
   <!-- Tile shadows -->
-  <g fill="#2a1203" opacity="0.75" filter="url(#dockShadow)">
+  <g fill="#2a1203" opacity="0.60" filter="url(#dockShadow)">
     <rect x="58" y="62" width="110" height="105" rx="18"/>
     <rect x="195" y="62" width="110" height="105" rx="18"/>
     <rect x="332" y="62" width="110" height="105" rx="18"/>
