@@ -1,0 +1,251 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="760" height="290"
+     viewBox="0 0 760 290">
+
+  <defs>
+    <linearGradient id="aiBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2DFC3"/>
+      <stop offset="100%" stop-color="#E8CFAC"/>
+    </linearGradient>
+
+    <linearGradient id="aiTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B280A"/>
+      <stop offset="100%" stop-color="#3C1700"/>
+    </linearGradient>
+
+    <linearGradient id="aiBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#601C01"/>
+      <stop offset="50%" stop-color="#E46B25"/>
+      <stop offset="100%" stop-color="#601C01"/>
+    </linearGradient>
+
+    <filter id="aiShadow" x="-20%" y="-20%"
+            width="140%" height="150%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Main card -->
+  <rect x="2" y="2" width="756" height="286" rx="20"
+        fill="url(#aiBg)"/>
+  <rect x="2" y="2" width="756" height="286" rx="20"
+        fill="none" stroke="#601C01"
+        stroke-width="5" opacity=".75"/>
+
+  <!-- Header -->
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="27" y="39" fill="#601C01"
+          font-size="15" font-weight="800"
+          letter-spacing="2.5">
+      AI / MACHINE LEARNING
+    </text>
+
+    <text x="731" y="39" text-anchor="end"
+          fill="#E46B25" font-size="15"
+          font-weight="700" letter-spacing="2">
+      15 / TECHNOLOGIES
+    </text>
+  </g>
+
+  <path d="M27 55 H733"
+        stroke="#601C01" stroke-width="2" opacity=".5"/>
+
+  <!-- Column shadows -->
+  <g fill="#2A1203" opacity=".25"
+     filter="url(#aiShadow)">
+    <rect x="22" y="75" width="170" height="192" rx="12"/>
+    <rect x="204" y="75" width="170" height="192" rx="12"/>
+    <rect x="386" y="75" width="170" height="192" rx="12"/>
+    <rect x="568" y="75" width="170" height="192" rx="12"/>
+  </g>
+
+  <!-- Column backgrounds -->
+  <g fill="#601C01" opacity=".09"
+     stroke="#601C01" stroke-width="1"
+     stroke-opacity=".2">
+    <rect x="22" y="75" width="170" height="192" rx="12"/>
+    <rect x="204" y="75" width="170" height="192" rx="12"/>
+    <rect x="386" y="75" width="170" height="192" rx="12"/>
+    <rect x="568" y="75" width="170" height="192" rx="12"/>
+  </g>
+
+  <!-- Shared foundation -->
+  <rect x="22" y="260" width="716" height="5" rx="2"
+        fill="url(#aiBase)"/>
+
+  <path d="M35 273 H725"
+        stroke="#601C01" stroke-width="1" opacity=".35"/>
+
+  <g font-family="Inter, Segoe UI, sans-serif">
+
+    <!-- COLUMN 1: AI FOUNDATIONS -->
+
+    <g>
+      <rect x="30" y="85" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="107" y="108" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">LLMs</text>
+    </g>
+
+    <g>
+      <rect x="30" y="127" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="107" y="150" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Chatbots</text>
+    </g>
+
+    <g>
+      <rect x="30" y="169" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="107" y="192" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">RAG Systems</text>
+    </g>
+
+    <g>
+      <rect x="30" y="211" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="107" y="234" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Embeddings</text>
+    </g>
+
+
+    <!-- COLUMN 2: GENERATIVE AI & AGENTS -->
+
+    <g>
+      <rect x="212" y="85" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="289" y="108" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Gen-AI</text>
+    </g>
+
+    <g>
+      <rect x="212" y="127" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="289" y="150" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Prompting</text>
+    </g>
+
+    <g>
+      <rect x="212" y="169" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="289" y="192" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Agent Development</text>
+    </g>
+
+    <g>
+      <rect x="212" y="211" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="289" y="234" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Multi-Agent Systems</text>
+    </g>
+
+
+    <!-- COLUMN 3: AI INFRASTRUCTURE -->
+
+    <g>
+      <rect x="394" y="85" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="471" y="108" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Vector Storage</text>
+    </g>
+
+    <g>
+      <rect x="394" y="127" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="471" y="150" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">AI Integration</text>
+    </g>
+
+    <g>
+      <rect x="394" y="169" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="471" y="192" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Pydantic AI</text>
+    </g>
+
+    <g>
+      <rect x="394" y="211" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="471" y="234" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">AI Automation</text>
+    </g>
+
+
+    <!-- COLUMN 4: DATA & ML -->
+
+    <g>
+      <rect x="576" y="85" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="653" y="108" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Lang-chain</text>
+    </g>
+
+    <g>
+      <rect x="576" y="127" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="653" y="150" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Pandas</text>
+    </g>
+
+    <g>
+      <rect x="576" y="169" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="653" y="192" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Numpy</text>
+    </g>
+
+    <g>
+      <rect x="576" y="211" width="154" height="36" rx="8"
+            fill="url(#aiTile)" stroke="#E46B25"
+            stroke-opacity=".45"/>
+      <text x="653" y="234" text-anchor="middle"
+            fill="#F2DFC3" font-size="15"
+            font-weight="700">Scikit-learn</text>
+    </g>
+  </g>
+
+  <!-- Foundation details -->
+  <g fill="#601C01">
+    <circle cx="35" cy="280" r="3"/>
+    <circle cx="725" cy="280" r="3"/>
+  </g>
+
+  <text x="380" y="283" text-anchor="middle"
+        font-family="Inter, Segoe UI, sans-serif"
+        font-size="9" font-weight="700"
+        letter-spacing="3" fill="#8A421D">
+    LEARN  /  BUILD  /  INTELLIGENCE
+  </text>
+
+</svg>
